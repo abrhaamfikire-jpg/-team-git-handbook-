@@ -1,49 +1,29 @@
-# Software Engineering Professional Practice
+# Basic Git Commands
 
 ## 1. Introduction
 
-Software Engineering is the systematic approach to designing, developing, testing, and maintaining software systems.
+Git is a distributed version control system used by software developers.
 
-Software Engineering Professional Practice refers to the responsibilities, principles, and standards that software engineers follow in their professional work.
+It helps developers track changes in their source code.
 
-## 2. Evolution of Software Engineering
+Git allows developers to save different versions of their projects.
 
-Software engineering has developed over time to improve the quality and reliability of software. It helps developers manage complex projects and solve problems systematically.
+It makes teamwork easier by allowing multiple developers to work together.
 
-## 3. Importance of Software Engineering
+Git helps developers manage project history and recover previous versions.
 
-- Improves software quality.
-- Reduces development errors.
-- Supports teamwork.
-- Improves software maintenance.
-- Helps deliver reliable software.
+## 2. Important Git Commands
 
-## 4. Professional Responsibilities
+- git init: Creates a new Git repository.
+- git status: Shows the current repository status.
+- git add: Adds changes to the staging area.
+- git commit: Saves staged changes.
+- git log: Displays commit history.
+- git clone: Copies a remote repository.
 
-Software engineers should:
-- Protect user privacy.
-- Develop reliable software.
-- Respect intellectual property.
-- Communicate honestly.
-- Follow professional standards.
-
-## 5. Conclusion
-
-Software engineering professional practice helps engineers develop reliable software while maintaining professional responsibility and ethical standards.
-
-## Example Git Commands
+## 3. Examples
 
 ```bash
 git status
 git log --oneline
-```
-## 6. Benefits of Professional Practice
-
-Professional practice provides several benefits in software engineering:
-
-- Builds trust between software engineers and clients.
-- Encourages teamwork and effective communication.
-- Protects users from software-related risks.
-- Promotes continuous learning and improvement.
-- Ensures software meets professional standards.
 
