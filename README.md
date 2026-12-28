@@ -1,9 +1,11 @@
 # -team-git-handbook-
 
+             Team Members:
+             
+- abrhaamfikire cep0009/18- Maintainer
+- Abenezer Getachew cep0004/18 - Contributor
+- Abenezer Sheno cep0005/18 - Contributor
+- Abdulaziz Kedir Ahmed cep0003/18 - Contributor
+- Abdulaziz Ali Mohammed cep0002/18 - Contributor
 
-Team Members:
-            1 (Maintainer): abrhaamfikire-jpg
-            2 Abenezer Getachew cep0004/18
-            3 Abenezer Sheno cep0005/18
-            4 Abdulaziz Kedir Ahmed cep0003/18
-            5 Abdulaziz Ali Mohammed cep0002/18
+
